@@ -1416,6 +1416,7 @@ A curated list of awesome Rust frameworks, libraries and software.
 * [docopt/docopt.rs](https://github.com/docopt/docopt.rs) - Docopt for Rust (command line argument parser). *(archived)*
 * [derniercri/snatch](https://github.com/derniercri/snatch) - A simple, fast and interruptable download accelerator, written in Rust
 * [akeru-inc/xcnotary](https://github.com/akeru-inc/xcnotary) - the missing macOS app notarization helper, built with Rust *(archived)*
+* [voquanghoa/vtop2](https://github.com/voquanghoa/vtop2) - A graphical activity monitor for the terminal with live CPU and memory charts and a process list, a Rust rewrite of vtop
 
 ### Logging and Configuration
 
